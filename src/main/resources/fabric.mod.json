@@ -1,0 +1,21 @@
+
+{
+  "schemaVersion": 1,
+  "id": "zenx_dash",
+  "version": "1.0.0",
+  "name": "ZenX Dash",
+  "description": "Configurable movement dash for Minecraft 1.21.11",
+  "authors": ["HORIZONEMC"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.zenx.dash.ZenXDashClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
