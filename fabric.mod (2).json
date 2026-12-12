@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "zenx_dash",
+  "version": "${version}",
+  "name": "ZenX Dash",
+  "description": "A configurable, non-combat movement dash for Fabric.",
+  "authors": ["ZenX"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.zenx.dash.ZenXDashClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
