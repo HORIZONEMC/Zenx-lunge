@@ -47,7 +47,6 @@ public final class ZenXDashClient implements ClientModInitializer {
         double z = (look.z / horizontalLength) * strength;
 
         player.addVelocity(x, DashConfig.get().verticalBoost, z);
-        player.velocityModified = true;
 
         nextDashTimeMs = now + DashConfig.get().cooldownMs;
     }
